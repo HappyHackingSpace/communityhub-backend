@@ -1,5 +1,7 @@
 # CommunityHub Backend
 
+English · [Kurmancî](README.kmr.md)
+
 A modern, multi-tenant community platform backend built with **NestJS 11**, **TypeScript**, **PostgreSQL**, and **Redis**.
 
 ## Description
